@@ -1,0 +1,54 @@
+{
+  "domain": "dreemyai.fun",
+  "slug": "dreemy-photo-animate-hair-or-background-first",
+  "order": 13,
+  "releaseAt": "2027-01-05T09:00:00.000Z",
+  "reviewedAt": "2026-12-01T09:44:19.822Z",
+  "contentSha256": "04b5ed5e4b03f78555cfe7b7fcdd32401e204fd624bfff53e6ccf04fc4761c86",
+  "readerTask": "Decide whether the character or the setting should move first, then review a single boundary where animation artifacts would distract.",
+  "sources": [
+    {
+      "url": "https://www.dreemy.ai/faqs",
+      "note": "Dreemy publishes an FAQ for its character and generated-media workflows.",
+      "checkedAt": "2026-12-01T08:53:23.633Z",
+      "name": "dreemy.ai — faqs"
+    },
+    {
+      "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+      "note": "Adobe describes how storyboards break an idea into visible frames and sequences.",
+      "checkedAt": "2026-12-01T08:53:23.633Z",
+      "name": "adobe.com — storyboarding.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "dreemyai.fun",
+    "slug": "dreemy-photo-animate-hair-or-background-first",
+    "guideSha256": "8eb513f26eab196ed8a61ad2512f1d5b827925ea9e68e273b43741c9fb90d6a4",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "The fixed railing allows a viewer to distinguish intended branch or hair movement from a moving background.",
+    "checkedAt": "2026-12-01T09:08:45.811Z",
+    "sourceUrls": [
+      "https://www.dreemy.ai/faqs",
+      "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "dreemy-image-to-video-preserve-scene",
+      "dreemy-character-image-full-frame-one-prop",
+      "dreemy-image-brief-separate-fabric-and-light"
+    ]
+  },
+  "illustration": {
+    "alt": "A balcony portrait includes detail views of a moving lock of hair and leaves shifting in the distance.",
+    "sha256": "f2ec750d8eccd6bf5b5f6d9cbe67d20dc725c31408cb71ae3dcb862c711d7964",
+    "path": "public/assets/editorial-dreemy-photo-animate-hair-or-background-first.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-7df6e627-3a58-4cd8-81a8-e5089a83504d.png",
+    "checkedAt": "2026-12-01T09:27:52.205190+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

@@ -310,6 +310,31 @@
           "https://www.dreemy.ai/terms"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "dreemy-photo-animate-hair-or-background-first",
+      "title": "Dreemy Image to Video: Choose Hair Motion or Background Motion",
+      "readerQuestion": "Dreemy Image to Video: Choose Hair Motion or Background Motion",
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "notBefore": "2027-01-05T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "04b5ed5e4b03f78555cfe7b7fcdd32401e204fd624bfff53e6ccf04fc4761c86",
+      "wordCount": 202,
+      "editorialIntent": "Decide whether the character or the setting should move first, then review a single boundary where animation artifacts would distract.",
+      "sources": [
+        [
+          "dreemy.ai — faqs",
+          "https://www.dreemy.ai/faqs"
+        ],
+        [
+          "adobe.com — storyboarding.html",
+          "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

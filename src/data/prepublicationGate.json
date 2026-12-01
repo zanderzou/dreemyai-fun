@@ -565,6 +565,58 @@
       ],
       "observations": [],
       "certificateDigest": "8746ec7316b0fc1138503dc00885432ac869c9b2834f053f3dfd468937568047"
+    },
+    "dreemy-photo-animate-hair-or-background-first": {
+      "schemaVersion": 1,
+      "domain": "dreemyai.fun",
+      "slug": "dreemy-photo-animate-hair-or-background-first",
+      "order": 13,
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "activationAt": "2027-01-05T09:00:00.000Z",
+      "contentSha256": "04b5ed5e4b03f78555cfe7b7fcdd32401e204fd624bfff53e6ccf04fc4761c86",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:44:19.822Z",
+      "factsCheckedAt": "2026-12-01T09:44:19.822Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "dreemy.ai — faqs",
+          "url": "https://www.dreemy.ai/faqs",
+          "checkedAt": "2026-12-01T08:53:23.633Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/dreemy-photo-animate-hair-or-background-first.json",
+              "sha256": "cd52a2dd41fab884e6deb420980f6d9285c2eab534d2ca86bf5fbc4a5adf33b8"
+            }
+          ]
+        },
+        {
+          "name": "adobe.com — storyboarding.html",
+          "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+          "checkedAt": "2026-12-01T08:53:23.633Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/dreemy-photo-animate-hair-or-background-first.json",
+              "sha256": "cd52a2dd41fab884e6deb420980f6d9285c2eab534d2ca86bf5fbc4a5adf33b8"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "5e4fe4d7a8d48c0c442efb0af04c191db1f22f0096c43206553a7f825563f9ff"
     }
   }
 }
