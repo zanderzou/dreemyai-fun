@@ -617,6 +617,60 @@
       ],
       "observations": [],
       "certificateDigest": "5e4fe4d7a8d48c0c442efb0af04c191db1f22f0096c43206553a7f825563f9ff"
+    },
+    "dreemy-room-layout-two-camera-angles": {
+      "schemaVersion": 1,
+      "domain": "dreemyai.fun",
+      "slug": "dreemy-room-layout-two-camera-angles",
+      "order": 14,
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "activationAt": "2027-01-12T09:00:00.000Z",
+      "contentSha256": "3caf6a06f7093a860dcb2c934e21c49f421fe1ef39ba2f2fc3058a6d036eba91",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:01:23.129Z",
+      "factsCheckedAt": "2026-12-12T03:01:23.129Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Dreemy AI product overview",
+          "url": "https://www.dreemy.ai/",
+          "checkedAt": "2026-12-12T02:58:16.750Z",
+          "supports": "Describes text-to-image generation. The guide does not claim that it keeps a persistent room layout.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/dreemy-room-layout-two-camera-angles.json",
+              "sha256": "7cee068f76cf31f8fcbb8729b0558326bf8466731b00049e0a3585d1f9c80995"
+            }
+          ]
+        },
+        {
+          "name": "Adobe: planning a storyboard",
+          "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+          "checkedAt": "2026-12-12T02:58:16.750Z",
+          "supports": "Explains using separately planned shots as a visual guide before making the final scene.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/dreemy-room-layout-two-camera-angles.json",
+              "sha256": "7cee068f76cf31f8fcbb8729b0558326bf8466731b00049e0a3585d1f9c80995"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "79fc6219b91d44dfe0a69da8e985a5f0960a23cde5f1b46e08a46172fad4810e"
     }
   }
 }

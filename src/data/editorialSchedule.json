@@ -335,6 +335,31 @@
           "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "dreemy-room-layout-two-camera-angles",
+      "title": "Dreemy AI Image Planning: Show the Same Room From Two Angles",
+      "readerQuestion": "How do I plan two image prompts that show different angles of the same room?",
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "notBefore": "2027-01-12T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "3caf6a06f7093a860dcb2c934e21c49f421fe1ef39ba2f2fc3058a6d036eba91",
+      "wordCount": 1073,
+      "editorialIntent": "Sketch a simple floor plan and use three fixed landmarks to describe two views of one fictional room. Diagnose the landmarks before refining the image style.",
+      "sources": [
+        [
+          "Dreemy AI product overview",
+          "https://www.dreemy.ai/"
+        ],
+        [
+          "Adobe: planning a storyboard",
+          "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

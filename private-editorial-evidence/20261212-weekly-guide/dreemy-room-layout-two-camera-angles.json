@@ -1,0 +1,31 @@
+{
+  "domain": "dreemyai.fun",
+  "slug": "dreemy-room-layout-two-camera-angles",
+  "reviewedAt": "2026-12-12T03:01:23.129Z",
+  "releaseAt": "2027-01-12T09:00:00.000Z",
+  "contentSha256": "3caf6a06f7093a860dcb2c934e21c49f421fe1ef39ba2f2fc3058a6d036eba91",
+  "bodyWords": 1073,
+  "sources": [
+    {
+      "name": "Dreemy AI product overview",
+      "url": "https://www.dreemy.ai/",
+      "checkedAt": "2026-12-12T02:58:16.750Z",
+      "supports": "Describes text-to-image generation. The guide does not claim that it keeps a persistent room layout."
+    },
+    {
+      "name": "Adobe: planning a storyboard",
+      "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+      "checkedAt": "2026-12-12T02:58:16.750Z",
+      "supports": "Explains using separately planned shots as a visual guide before making the final scene."
+    }
+  ],
+  "editorialReview": "Original camera positions and landmarks, two view-specific briefs, troubleshooting a mirrored layout, visibility checklist and stop rule. No result or account claimed.",
+  "readerTask": "How do I plan two image prompts that show different angles of the same room?",
+  "illustration": {
+    "path": "public/assets/editorial-dreemy-room-layout-two-camera-angles.webp",
+    "sha256": "4bf0f4cecf5f0e79ac717ed1686a4ea0991574907beddede6b3b6cf63b68ed83",
+    "alt": "An overhead repair shop plan with a window on the north wall, a blue cabinet on the east wall, a workbench in the center and two camera positions.",
+    "originalSha256": "ab5b136ddcf89081c183153fb9da5a9e0e093067dfb551c3e6858f6e4d43927a"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
